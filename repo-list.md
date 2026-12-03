@@ -82,9 +82,9 @@
 |[quantexa-random-sample](https://github.com/civic-health-innovation-labs/quantexa-random-sample)||Random Samples from Feature Extraction|
 |📦[rio_pipelines](https://github.com/civic-health-innovation-labs/rio_pipelines)||All the pipelines required to ingest data|
 |[ro-crete-metadata](https://github.com/civic-health-innovation-labs/ro-crete-metadata)|||
-|[sde-forge-admin](https://github.com/civic-health-innovation-labs/sde-forge-admin)||admin infrastructure for SDE Forge technical skills residential|
-|[sde-forge-tre](https://github.com/civic-health-innovation-labs/sde-forge-tre)||Trusted Research Environments for the SDE Forge Technical Skills residential|
-|[skillshub-session4](https://github.com/civic-health-innovation-labs/skillshub-session4)||SkillsHub Retreat: Workstream B exercises (NORTHSTAR lessons)|
+|[sde-forge-admin](https://github.com/civic-health-innovation-labs/sde-forge-admin)|SDE Forge Skills Hub|admin infrastructure for SDE Forge technical skills residential|
+|[sde-forge-tre](https://github.com/civic-health-innovation-labs/sde-forge-tre)|SDE Forge Skills Hub|Trusted Research Environments for the SDE Forge Technical Skills residential|
+|[skillshub-session4](https://github.com/civic-health-innovation-labs/skillshub-session4)|SDE Forge Skills Hub|SkillsHub Retreat: Workstream B exercises (NORTHSTAR lessons)|
 |[teaching-postgresql](https://github.com/civic-health-innovation-labs/teaching-postgresql)||Manual for creation of the VM on AWS with PostgreSQL instance and pgAdmin interface.|
 |📦[test-mric-CICD](https://github.com/civic-health-innovation-labs/test-mric-CICD)|||
 |[women-health-ckan](https://github.com/civic-health-innovation-labs/women-health-ckan)||Configured pipeline for processing and publishing women’s health datasets to Liverpool Digital Commons via the CKAN API.|
