@@ -5,7 +5,9 @@ Repository for development processes and standards for use of repositories and c
 [How we use GitHub](https://github.com/civic-health-innovation-labs/chil-dev-docs/blob/main/using-github.md)
 
 ## Programming Languages and Development Tools
-[TODO List usual languages and tools we use here, add link to training docs]
+[List of developer skills and materials](skills.md)
+
+[TODO] Add list of tools
 
 ## Trustworthy Research Environments
 
@@ -25,6 +27,10 @@ https://www.turing.ac.uk/research/research-projects/turing-way
 
 https://www.turing.ac.uk/research/research-projects/data-safe-havens-cloud
 
+There is also a nationally developed glossary of terms here:
+
+https://glossary.uktre.org/en/v1.1/
+
 You will also want to take a look at some of the security expectations we have:
 
 https://www.gov.uk/government/publications/secure-connected-places-playbook-documents/conducting-a-stride-based-threat-analysis
@@ -32,6 +38,9 @@ https://www.gov.uk/government/publications/secure-connected-places-playbook-docu
 https://www.ncsc.gov.uk/cyberessentials/overview
 
 https://learn.microsoft.com/en-gb/azure/well-architected/security/
+
+This is a useful guide for managing egress of data and how data should be anonymised:
+https://securedatagroup.org/wp-content/uploads/2025/03/sdc-handbook-v2.0.pdf
 
 ## Folder Structure
 ```
@@ -43,6 +52,7 @@ https://learn.microsoft.com/en-gb/azure/well-architected/security/
         └── personas-and-use-cases.md //  Template and guidance for user stories
     └── glossary.md // Glossary of terms 
     └── project-management.md // Overview of project management approach
+    └── skills.md // Skills and recommended training materials for dev team
     └── using-github.md // Guidance for using GitHub
 ```
 
