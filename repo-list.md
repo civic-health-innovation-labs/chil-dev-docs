@@ -70,7 +70,7 @@
 |📦[mric-pseudonymisation-evaluation](https://github.com/civic-health-innovation-labs/mric-pseudonymisation-evaluation)||To measure the performance and accuracy of different tools that can be used for pseudonymisation.|
 |[mric-quantexa](https://github.com/civic-health-innovation-labs/mric-quantexa)||Repository for Quantexa project related code.|
 |[mric-quantexa-cloud-quick-start](https://github.com/civic-health-innovation-labs/mric-quantexa-cloud-quick-start)||Fork of the Quantexa Cloud Quick Start tool, with configuration customised for the M-RIC project.|
-|[mric-redcap](https://github.com/civic-health-innovation-labs/mric-redcap)||MRIC Redcap - https://mric-redcap.co.uk|
+|[mric-redcap](https://github.com/civic-health-innovation-labs/mric-redcap)|MRIC|For the moment, notes about MRIC Redcap|
 |📦[mric-rio-data-source](https://github.com/civic-health-innovation-labs/mric-rio-data-source)||Data Source configuration for FlowEHR deployments that implements data ingestion from RIO database|
 |[mric-scripts](https://github.com/civic-health-innovation-labs/mric-scripts)||Repository for general purpose scripts relating to the M-RIC project.|
 |📦[mric-security](https://github.com/civic-health-innovation-labs/mric-security)||Repo for security documentation|
