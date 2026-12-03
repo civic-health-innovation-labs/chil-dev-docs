@@ -5,7 +5,7 @@
 |[DataEngineeringforHealthcare101](https://github.com/civic-health-innovation-labs/DataEngineeringforHealthcare101)|||
 |[Diagnosis_and_Medications_Lists](https://github.com/civic-health-innovation-labs/Diagnosis_and_Medications_Lists)||This repository has been setup to share lists of diagnosis and medications associated with Mental Health Patients. Currently, the drug lists come from the Merseycare RIO system.|
 |[Early-ISAB-Reporting--2025-](https://github.com/civic-health-innovation-labs/Early-ISAB-Reporting--2025-)||A collection of notebooks that capture the different aspects of data analysis in 2025 and those issues that we have worked to resolve.|
-|[GenJERE](https://github.com/civic-health-innovation-labs/GenJERE)|||
+|[GenJERE](https://github.com/civic-health-innovation-labs/GenJERE)||GenJERE pipeline executes Generative Entitiy Extraction:- extraction of clinical named entities (e.g. symptoms, conditions) from EHR, Generative Relation Extraction:- extraction of links or relations between clinical named entities from EHR e.g. "sleepiness" is an adverse reaction of "drug X", Generative Evidence Extraction:- extraction of spans of text supporting existence of the named entities and the relations. |
 |[HeifER](https://github.com/civic-health-innovation-labs/HeifER)||HeifER is a micro project/service for management of pipelines, ADF and Databricks cluster.|
 |[OpenLandingZoneProcessing](https://github.com/civic-health-innovation-labs/OpenLandingZoneProcessing)||Functions trigger ADF on new files and copy CSV/Parquet data to required locations.|
 |[PipeLINES](https://github.com/civic-health-innovation-labs/PipeLINES)||Pipeline templates for the HeifER project.|
@@ -30,7 +30,7 @@
 |[chil-dev-docs](https://github.com/civic-health-innovation-labs/chil-dev-docs)||Repository for development processes and standards for use of repositories and code approach. A good place for people to start to understand how to contribute here.|
 |[chil-llm-data-processing](https://github.com/civic-health-innovation-labs/chil-llm-data-processing)||Cleaned version of the CMI package for processing patient records using LLM chains.|
 |[cmi](https://github.com/civic-health-innovation-labs/cmi)||Automatically detect patient eligibility to participate in research. |
-|[cmi_db](https://github.com/civic-health-innovation-labs/cmi_db)|||
+|[cmi_db](https://github.com/civic-health-innovation-labs/cmi_db)||An app launching an interface that visualises the cohort of eligible patients ranked based on an eligibility score.|
 |📦[cost_management](https://github.com/civic-health-innovation-labs/cost_management)||Queries to generate Cost datasets across subscriptions|
 |[dasc513-data-engineering](https://github.com/civic-health-innovation-labs/dasc513-data-engineering)|||
 |[data-charter-website](https://github.com/civic-health-innovation-labs/data-charter-website)||Website for the Liverpool City Region Community Charter on Data and AI — 11 principles written by 59 residents.|
@@ -40,8 +40,8 @@
 |📦[devel_rio_free_text_sizes](https://github.com/civic-health-innovation-labs/devel_rio_free_text_sizes)||Scripts for computations of sizes of free text fields.|
 |[devel_static_content](https://github.com/civic-health-innovation-labs/devel_static_content)||A shared repository for static content (like PNG for issues).|
 |[digital-commons-data](https://github.com/civic-health-innovation-labs/digital-commons-data)||A repo to maintain the code for automated datasets upload |
-|[dtd_decoding](https://github.com/civic-health-innovation-labs/dtd_decoding)|||
-|[dtd_gen_db](https://github.com/civic-health-innovation-labs/dtd_gen_db)|||
+|[dtd_decoding](https://github.com/civic-health-innovation-labs/dtd_decoding)||Detecting signals of Difficult to Treat or Treatment Resistant Depression. A chain of feature-specific agents or detectors, that either Support, Refute or Decline presence of any signalling information regarding a patient's mental illness status that is indicative of DTD.|
+|[dtd_gen_db](https://github.com/civic-health-innovation-labs/dtd_gen_db)||An app launching an interface that visualises the pattern of depression-related evidence detected from EHRs captured during patient care over a certain period of time.|
 |📦[etl-pipelines](https://github.com/civic-health-innovation-labs/etl-pipelines)|||
 |[gen_psychometrics](https://github.com/civic-health-innovation-labs/gen_psychometrics)||Leveraging LLMs and EHRs to automatically provide structured clinical assessments of a patient’s mental health.|
 |[helpers_library](https://github.com/civic-health-innovation-labs/helpers_library)||Analytics on RIO structured and unstructured patient EHRs.|
