@@ -1,14 +1,14 @@
 | Repo | Project | Description |
 |--|--|--|
 |[AppDAR](https://github.com/civic-health-innovation-labs/AppDAR)||Data Access Request application for Azure TRE|
-|[AzureTRE](https://github.com/civic-health-innovation-labs/AzureTRE)||An accelerator to help organizations build Trusted Research Environments on Azure.|
+|[AzureTRE](https://github.com/civic-health-innovation-labs/AzureTRE)|MRIC TRE|This is the Azure TRE open source repo with which we deploy our Azure TRE.|
 |[DataEngineeringforHealthcare101](https://github.com/civic-health-innovation-labs/DataEngineeringforHealthcare101)|||
 |[Diagnosis_and_Medications_Lists](https://github.com/civic-health-innovation-labs/Diagnosis_and_Medications_Lists)||This repository has been setup to share lists of diagnosis and medications associated with Mental Health Patients. Currently, the drug lists come from the Merseycare RIO system.|
 |[Early-ISAB-Reporting--2025-](https://github.com/civic-health-innovation-labs/Early-ISAB-Reporting--2025-)||A collection of notebooks that capture the different aspects of data analysis in 2025 and those issues that we have worked to resolve.|
 |[GenJERE](https://github.com/civic-health-innovation-labs/GenJERE)|||
-|[HeifER](https://github.com/civic-health-innovation-labs/HeifER)||HeifER is a micro project/service for management of pipelines, ADF and Databricks cluster.|
-|[OpenLandingZoneProcessing](https://github.com/civic-health-innovation-labs/OpenLandingZoneProcessing)||Functions trigger ADF on new files and copy CSV/Parquet data to required locations.|
-|[PipeLINES](https://github.com/civic-health-innovation-labs/PipeLINES)||Pipeline templates for the HeifER project.|
+|[HeifER](https://github.com/civic-health-innovation-labs/HeifER)|MRIC Pipelines|HeifER is a micro project/service for management of pipelines, ADF and Databricks cluster.This is the repo that is used tomanage the infrastructure for the Rio pipeline|
+|[OpenLandingZoneProcessing](https://github.com/civic-health-innovation-labs/OpenLandingZoneProcessing)|MRIC Pipelines|Functions trigger ADF on new files and copy CSV/Parquet data to required locations.|
+|[PipeLINES](https://github.com/civic-health-innovation-labs/PipeLINES)|MRIC Pipelines|Pipeline templates for the HeifER project. This is used to deploy pipelines in Heifer|
 |[Provider-Data-Exchange](https://github.com/civic-health-innovation-labs/Provider-Data-Exchange)||Provider Data Exchange (PDE) project exploring how adult social care data can be brought together to support better reporting, benchmarking and insights.|
 |[RedCAP-Administration-Documents](https://github.com/civic-health-innovation-labs/RedCAP-Administration-Documents)||A comprehensive guidance for the oversight of RedCAP projects|
 |[SyntheticDataGEN](https://github.com/civic-health-innovation-labs/SyntheticDataGEN)||Synthetic data generator (dummy data generator) for the Microsoft SQL Server database.|
@@ -45,28 +45,28 @@
 |📦[etl-pipelines](https://github.com/civic-health-innovation-labs/etl-pipelines)|||
 |[gen_psychometrics](https://github.com/civic-health-innovation-labs/gen_psychometrics)||Leveraging LLMs and EHRs to automatically provide structured clinical assessments of a patient’s mental health.|
 |[helpers_library](https://github.com/civic-health-innovation-labs/helpers_library)||Analytics on RIO structured and unstructured patient EHRs.|
-|[holmusk-change-approval](https://github.com/civic-health-innovation-labs/holmusk-change-approval)||Repository for approving requests for Holmusk.|
+|[holmusk-change-approval](https://github.com/civic-health-innovation-labs/holmusk-change-approval)|Holmusk|Repository for approving requests for Holmusk.|
 |📦[infrastructure-mric](https://github.com/civic-health-innovation-labs/infrastructure-mric)|||
-|📦[mric-az-function-ingestion](https://github.com/civic-health-innovation-labs/mric-az-function-ingestion)||Azure Function Automating Ingestion Pipeline Triggering|
-|[mric-azure-tre](https://github.com/civic-health-innovation-labs/mric-azure-tre)||An accelerator to help organizations build Trusted Research Environments on Azure.|
-|[mric-bak-etl](https://github.com/civic-health-innovation-labs/mric-bak-etl)||Simple pipeline that unloads incoming bacpac files into the Microsoft SQL Server running on VM.|
-|[mric-bak-sending](https://github.com/civic-health-innovation-labs/mric-bak-sending)||Simple PowerShell scripts that send the latest .bak file to the Azure Storage Account's blob.|
+|📦[mric-az-function-ingestion](https://github.com/civic-health-innovation-labs/mric-az-function-ingestion)|MRIC Pipelines|Azure Function Automating Ingestion Pipeline Triggering|
+|[mric-azure-tre](https://github.com/civic-health-innovation-labs/mric-azure-tre)|MRIC TRE|This is the repo for the MRIC TRE deployment. It is currently public and we manage our deployments using CI/CD.|
+|[mric-bak-etl](https://github.com/civic-health-innovation-labs/mric-bak-etl)|MRIC Pipelines|Simple pipeline that unloads incoming bacpac files into the Microsoft SQL Server running on VM.|
+|[mric-bak-sending](https://github.com/civic-health-innovation-labs/mric-bak-sending)|MRIC Pipelines|Simple PowerShell scripts that send the latest .bak file to the Azure Storage Account's blob.|
 |[mric-csv-copier](https://github.com/civic-health-innovation-labs/mric-csv-copier)||A PowerShell simple script that copies CSV files from a folder (created by Spark) into plain CSV files with their correct names.|
 |[mric-data-access-request](https://github.com/civic-health-innovation-labs/mric-data-access-request)||Data Access Request application|
 |[mric-data-catalogue](https://github.com/civic-health-innovation-labs/mric-data-catalogue)||Data catalogue for MerseyCare datasets|
 |[mric-data-issue-reporting](https://github.com/civic-health-innovation-labs/mric-data-issue-reporting)||Repository for reporting data issues in M-RIC project.|
-|[mric-docs](https://github.com/civic-health-innovation-labs/mric-docs)||M-RIC project documentation.|
-|[mric-docs-2026](https://github.com/civic-health-innovation-labs/mric-docs-2026)|||
+|[mric-docs](https://github.com/civic-health-innovation-labs/mric-docs)|MRIC Documentation|M-RIC project documentation which contains all the design docs for the projects.|
+|[mric-docs-2026](https://github.com/civic-health-innovation-labs/mric-docs-2026)|MRIC Documentation|This repo serves as the strategic planning site for the team. I has all the epics that we use to give direction to the team on the expected outcomes of the work package|
 |📦[mric-flowehr](https://github.com/civic-health-innovation-labs/mric-flowehr)||Private M-RIC FlowEHR, a platform for data ingestion, transformation and serving for clinical research and innovation.|
 |[mric-heifer](https://github.com/civic-health-innovation-labs/mric-heifer)||HeifER is a micro project/service for management of pipelines, ADF and Databricks cluster.|
 |📦[mric-landing](https://github.com/civic-health-innovation-labs/mric-landing)||Central landing zone containing build agents, data sources and VPN gateway for M-RIC environments in Azure.|
 |[mric-landingzone-processing](https://github.com/civic-health-innovation-labs/mric-landingzone-processing)||Using Azure functions to copy data from source to destination for different companies|
 |[mric-lcc-file-upload-page](https://github.com/civic-health-innovation-labs/mric-lcc-file-upload-page)||A simple web page to allow Liverpool City Council to upload CSV files to an Azure storage blob inside the MRIC tenant.|
-|[mric-logic-app](https://github.com/civic-health-innovation-labs/mric-logic-app)|||
-|[mric-mbc](https://github.com/civic-health-innovation-labs/mric-mbc)|||
-|[mric-mgt-docs](https://github.com/civic-health-innovation-labs/mric-mgt-docs)||Repository for the storage of the TRE management process documentation.|
+|[mric-logic-app](https://github.com/civic-health-innovation-labs/mric-logic-app)|MRIC Management|A repo for managing credentials expiry for enterprise applications on Azure|
+|[mric-mbc](https://github.com/civic-health-innovation-labs/mric-mbc)|IOTA App|A repo for the deployment of the IOTA App led by Dan Joyce|
+|[mric-mgt-docs](https://github.com/civic-health-innovation-labs/mric-mgt-docs)|MRIC TRE|Repository for the storage of the TRE management process documentation.|
 |[mric-omop](https://github.com/civic-health-innovation-labs/mric-omop)||OMOP mapping of RiO database|
-|[mric-pipelines](https://github.com/civic-health-innovation-labs/mric-pipelines)||Central repository for data movement and transformation pipelines for M-RIC. These are deployed and hosted within mric-heifer.|
+|[mric-pipelines](https://github.com/civic-health-innovation-labs/mric-pipelines)|MRIC Pipelines|Central repository for data movement and transformation pipelines for M-RIC. These are deployed and hosted within mric-heifer.|
 |📦[mric-pseudonymisation-evaluation](https://github.com/civic-health-innovation-labs/mric-pseudonymisation-evaluation)||To measure the performance and accuracy of different tools that can be used for pseudonymisation.|
 |[mric-quantexa](https://github.com/civic-health-innovation-labs/mric-quantexa)||Repository for Quantexa project related code.|
 |[mric-quantexa-cloud-quick-start](https://github.com/civic-health-innovation-labs/mric-quantexa-cloud-quick-start)||Fork of the Quantexa Cloud Quick Start tool, with configuration customised for the M-RIC project.|
@@ -75,13 +75,13 @@
 |[mric-scripts](https://github.com/civic-health-innovation-labs/mric-scripts)||Repository for general purpose scripts relating to the M-RIC project.|
 |📦[mric-security](https://github.com/civic-health-innovation-labs/mric-security)||Repo for security documentation|
 |[mric-synthetic-data](https://github.com/civic-health-innovation-labs/mric-synthetic-data)||Synthetic data generator and static DB images for RiO database.|
-|[mric-tre](https://github.com/civic-health-innovation-labs/mric-tre)||For deployment of the M-RIC TRE|
+|[mric-tre](https://github.com/civic-health-innovation-labs/mric-tre)|MRIC TRE|For deployment of the M-RIC TRE|
 |[mric-tre-data-provisioning](https://github.com/civic-health-innovation-labs/mric-tre-data-provisioning)|||
 |[mric-users-permissions](https://github.com/civic-health-innovation-labs/mric-users-permissions)|||
-|[mric-vm-templates](https://github.com/civic-health-innovation-labs/mric-vm-templates)||Azure Virtual Machine Template definitions, primarily for use in the TRE|
+|[mric-vm-templates](https://github.com/civic-health-innovation-labs/mric-vm-templates)|Azure TRE|Azure Virtual Machine Template definitions, primarily for use in the TRE|
 |[quantexa-random-sample](https://github.com/civic-health-innovation-labs/quantexa-random-sample)||Random Samples from Feature Extraction|
 |📦[rio_pipelines](https://github.com/civic-health-innovation-labs/rio_pipelines)||All the pipelines required to ingest data|
-|[ro-crete-metadata](https://github.com/civic-health-innovation-labs/ro-crete-metadata)|||
+|[ro-crete-metadata](https://github.com/civic-health-innovation-labs/ro-crete-metadata)|Data Catalogue|RO crate format for the Rio data that we own|
 |[sde-forge-admin](https://github.com/civic-health-innovation-labs/sde-forge-admin)||admin infrastructure for SDE Forge technical skills residential|
 |[sde-forge-tre](https://github.com/civic-health-innovation-labs/sde-forge-tre)||Trusted Research Environments for the SDE Forge Technical Skills residential|
 |[skillshub-session4](https://github.com/civic-health-innovation-labs/skillshub-session4)||SkillsHub Retreat: Workstream B exercises (NORTHSTAR lessons)|
