@@ -15,6 +15,7 @@
 |[TemplatesVM](https://github.com/civic-health-innovation-labs/TemplatesVM)||Azure Virtual Machine Template definitions for the AzureTRE project.|
 |📦[anonymization](https://github.com/civic-health-innovation-labs/anonymization)||A playground for anonymization of records.|
 |📦[archive-mric-tre](https://github.com/civic-health-innovation-labs/archive-mric-tre)|||
+|[cgull-aro-server-playbooks](https://github.com/civic-health-innovation-labs/cgull-aro-server-playbooks)|CGULL|Ansible playbooks for the ARO servers|
 |[cgull-docs-2025](https://github.com/civic-health-innovation-labs/cgull-docs-2025)|CGULL|Some various bits of documentation - mostly notes, probably should be archived|
 |📦[cgull-k2-quality-check](https://github.com/civic-health-innovation-labs/cgull-k2-quality-check)|CGULL|K2 data quality check R script - Vincy's R script for K2 DQ|
 |📦[cgull-mssql-keys](https://github.com/civic-health-innovation-labs/cgull-mssql-keys)|CGULL|Repository for API Keys T-SQL code|
